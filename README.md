@@ -57,7 +57,7 @@ Requirements:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/MNM-Red-Team-Blue-Team-Lab.git
+git clone https://github.com/mnmzzzz-hack17/MNM-Red-Team-Blue-Team-Lab.git
 ```
 
 Navigate into the project:
